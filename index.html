@@ -3,39 +3,49 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#14181d">
 <title>Vagas para pesquisadora em saúde, 2027</title>
 <meta name="description" content="Concursos, seleções e bolsas para imunologia, parasitologia, genética e virologia. Salários, prazos, etapas e o que cai.">
 <meta property="og:title" content="Vagas para pesquisadora em saúde, 2027">
-<meta property="og:description" content="Fiocruz, Butantan, Estado de SP, universidades e pós-doutorado. Salários, prazos, etapas e o que cai.">
+<meta property="og:description" content="Fiocruz, Concurso Nacional Unificado, Butantan, Estado de SP, universidades e pós-doutorado. Salários, prazos, etapas e o que cai.">
 <meta property="og:type" content="article">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./page.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 
-<header class="nav">
-  <div class="container nav__in">
-    <a class="nav__mark" href="#topo">Vagas de pesquisa</a>
-    <ul class="nav__links">
-      <li><a href="#instituicoes">Instituições</a></li>
-      <li><a href="#preparo">Como se preparar</a></li>
-      <li><a href="#fontes">Fontes</a></li>
-    </ul>
+<header class="top">
+  <div class="container top__in">
+    <a class="top__mark" href="#inicio">Vagas de pesquisa</a>
+    <nav aria-label="Páginas">
+      <ul class="tabs" id="tabs">
+        <li><a href="#inicio">Quadro</a></li>
+        <li><a href="#fiocruz">Fiocruz</a></li>
+        <li><a href="#unificado">Concurso Unificado</a></li>
+        <li><a href="#estado">Estado de SP</a></li>
+        <li><a href="#universidades">Universidades</a></li>
+        <li><a href="#posdoc">Pós-doutorado</a></li>
+        <li><a href="#outros">Embrapa e outros</a></li>
+        <li><a href="#preparo">Como se preparar</a></li>
+        <li><a href="#fontes">Fontes</a></li>
+      </ul>
+    </nav>
   </div>
 </header>
 
-<main id="topo">
+<main>
 
-<section class="hero">
+<section class="page hero" id="inicio" data-title="Quadro">
   <div class="container hero__grid">
     <div>
-      <h1>Vagas para pesquisadora em saúde, 2027</h1>
+      <h1 tabindex="-1">Vagas para pesquisadora em saúde, 2027</h1>
       <p class="lead">Concursos, seleções e bolsas para imunologia, parasitologia, genética e virologia.</p>
       <p class="hero__meta">Atualizado em 11 de dezembro de 2026</p>
       <div class="hero__actions">
-        <a class="btn btn--primary" href="#instituicoes">Ver cada instituição</a>
+        <a class="btn btn--primary" href="#fiocruz">Começar pela Fiocruz</a>
         <a class="btn" href="#preparo">Como se preparar</a>
       </div>
     </div>
@@ -50,297 +60,339 @@
           <tr><th scope="col">Onde</th><th scope="col">Situação</th><th scope="col" class="num">Salário de entrada</th><th scope="col" class="num">Prazo</th></tr>
         </thead>
         <tbody>
-          <tr class="is-open"><td>IPA, Estado de SP</td><td>Inscrições abertas, área ambiental</td><td class="num">R$ 9.052,47</td><td class="num">22/12/2026</td></tr>
-          <tr><td>Pós-doc FAPESP</td><td>Vagas o ano todo, por projeto</td><td class="num">R$ 12.570,00</td><td class="num">contínuo</td></tr>
-          <tr><td>Fiocruz</td><td>Pedido em análise, sem edital</td><td class="num">R$ 13.686,72</td><td class="num">sem data</td></tr>
-          <tr><td>Butantan</td><td>Concurso de 2025 encerrado</td><td class="num">R$ 5.037,04</td><td class="num">sem data</td></tr>
-          <tr><td>USP, professora doutora</td><td>Um edital por área, ao longo do ano</td><td class="num">R$ 16.353,01</td><td class="num">acompanhar</td></tr>
-          <tr><td>Unifesp, professora</td><td>Edital de 2026 encerrado</td><td class="num">R$ 13.753,96</td><td class="num">acompanhar</td></tr>
-          <tr><td>Concurso Nacional Unificado</td><td>3ª edição prevista para o 2º semestre de 2027</td><td class="num">R$ 13.126,20</td><td class="num">2027</td></tr>
-          <tr><td>Universidades federais</td><td>Editais o ano todo, um por vaga</td><td class="num">R$ 13.288,85</td><td class="num">contínuo</td></tr>
-          <tr><td>Embrapa</td><td>Concurso de 2024 concluído, cadastro de reserva</td><td class="num">R$ 12.814,61</td><td class="num">sem data</td></tr>
+          <tr class="is-open"><td><a href="#estado">IPA, Estado de SP</a></td><td>Inscrições abertas, área ambiental</td><td class="num">R$ 9.052,47</td><td class="num">22/12/2026</td></tr>
+          <tr><td><a href="#posdoc">Pós-doc FAPESP</a></td><td>Vagas o ano todo, por projeto</td><td class="num">R$ 12.570,00</td><td class="num">contínuo</td></tr>
+          <tr><td><a href="#fiocruz">Fiocruz</a></td><td>Pedido em análise, sem edital</td><td class="num">R$ 13.686,72</td><td class="num">sem data</td></tr>
+          <tr><td><a href="#unificado">Concurso Nacional Unificado</a></td><td>3ª edição prevista para o 2º semestre de 2027</td><td class="num">R$ 13.126,20</td><td class="num">2027</td></tr>
+          <tr><td><a href="#estado">Butantan</a></td><td>Concurso de 2025 encerrado</td><td class="num">R$ 5.037,04</td><td class="num">sem data</td></tr>
+          <tr><td><a href="#universidades">USP, professora doutora</a></td><td>Um edital por área, ao longo do ano</td><td class="num">R$ 16.353,01</td><td class="num">acompanhar</td></tr>
+          <tr><td><a href="#universidades">Unifesp, professora</a></td><td>Edital de 2026 encerrado</td><td class="num">R$ 13.753,96</td><td class="num">acompanhar</td></tr>
+          <tr><td><a href="#universidades">Universidades federais</a></td><td>Editais o ano todo, um por vaga</td><td class="num">R$ 13.288,85</td><td class="num">contínuo</td></tr>
+          <tr><td><a href="#outros">Embrapa</a></td><td>Concurso de 2024 concluído, cadastro de reserva</td><td class="num">R$ 12.814,61</td><td class="num">sem data</td></tr>
         </tbody>
       </table>
-      <p class="sheet__note">Valores brutos do último edital ou da tabela citada. Bolsa não é salário. O prazo em destaque é o único aberto agora.</p>
+      <p class="sheet__note">Valores brutos do último edital ou da tabela citada. Bolsa não é salário. O prazo em destaque é o único aberto agora. Toque no nome para ir à página.</p>
     </div>
   </div>
 </section>
 
-<section class="section" id="instituicoes">
+<section class="page" id="fiocruz" data-title="Fiocruz">
   <div class="container">
-    <div class="section__head">
-      <h2>Cada instituição, aberta</h2>
-      <p>Toque no nome para ver situação, etapas, pesos e o que cai. Cada informação diz de onde veio.</p>
+    <div class="page__head">
+      <h2 tabindex="-1">Fiocruz</h2>
+      <p>Na Fiocruz o currículo pesa mais que a prova. Títulos e memorial somaram 80% da nota em 2023.</p>
     </div>
-
-    <div class="rows">
-
-      <details class="row">
-        <summary><span class="row__name">Fiocruz</span><span class="row__status">Pedido de concurso novo em análise</span><span class="row__pay">R$ 13.686,72</span></summary>
-        <div class="row__body">
-          <div>
-            <h3>Situação</h3>
-            <ul>
-              <li>A Fiocruz pediu 600 vagas novas ao Ministério da Gestão em maio de 2024, 200 delas de pesquisador. Até 11/12/2026 não saiu autorização, banca nem edital. <span class="tag">Nota técnica da Fiocruz, situação atual por cursinho</span></li>
-              <li>Cuidado com o número 600. Em janeiro de 2026 o governo chamou mais 225 aprovados do concurso de 2023, e o total de chamados desse concurso chegou a 600. É outra coisa. <span class="tag">Ministério da Saúde, 08/01/2026</span></li>
-              <li>Em 27/11/2026 o Decreto 13.176 liberou chamar 72 aprovados de pesquisador que ainda não tinham sido convocados. Vale só para quem passou no concurso de 2023. <span class="tag tag--off">Portal de notícias, 03/12/2026</span></li>
-              <li>Um cursinho diz que a Fiocruz deve entrar no 3º Concurso Nacional Unificado. Não há ato oficial. <span class="tag tag--off">Só cursinho</span></li>
-            </ul>
-          </div>
-          <div>
-            <h3>Como foi o concurso de 2023</h3>
-            <table>
-              <thead><tr><th scope="col">Etapa, quadro de Belo Horizonte</th><th scope="col" class="num">Peso na nota</th></tr></thead>
-              <tbody>
-                <tr><td>Discursiva, 2 questões do perfil em 4 horas</td><td class="num">20%</td></tr>
-                <tr><td>Títulos: artigos, ensino, orientações, projetos</td><td class="num">35%</td></tr>
-                <tr><td>Projeto de atuação e defesa de memorial</td><td class="num">45%</td></tr>
-              </tbody>
-            </table>
-            <p>Sem prova objetiva e sem matéria comum. Não cai lei do SUS nem português. Em Virologia caiu a imunidade aos flavivírus e a crítica de um achado de campo com mosquitos, ou seja, raciocínio científico.</p>
-            <p>Doutorado ainda não concluído não impede. Vale a ata de defesa com declaração da universidade (item 12.3.9 do edital).</p>
-            <p>Salário de entrada: vencimento R$ 6.463,37, gratificação R$ 1.619,20, titulação R$ 4.946,15 e auxílio-alimentação R$ 658,00. O valor de 2026 ainda não foi confirmado.</p>
-            <p>Não houve vaga em São Paulo. Os perfis da área dela saíram em Belo Horizonte, Rio, Recife, Salvador, Curitiba, Manaus e Porto Velho.</p>
-            <p class="src">Edital 03/2023 e anexos, lidos na íntegra. <a href="https://concurso2023.fiotec.fiocruz.br/Divulgacao/Edital-Fiocruz-2023-Pesquisador.pdf">Abrir o edital</a></p>
-          </div>
+    <article class="inst">
+      <div class="inst__head"><h3>Pesquisador em Saúde Pública</h3><span class="inst__pay">R$ 13.686,72</span><span class="inst__status">Pedido de concurso novo em análise, sem edital</span></div>
+      <div class="inst__body">
+        <div>
+          <h4>Situação</h4>
+          <ul>
+            <li>A Fiocruz pediu 600 vagas novas ao Ministério da Gestão em maio de 2024, 200 delas de pesquisador. Até 11/12/2026 não saiu autorização, banca nem edital. <span class="tag">Nota técnica da Fiocruz, situação atual por cursinho</span></li>
+            <li>Cuidado com o número 600. Em janeiro de 2026 o governo chamou mais 225 aprovados do concurso de 2023, e o total de chamados desse concurso chegou a 600. É outra coisa. <span class="tag">Ministério da Saúde, 08/01/2026</span></li>
+            <li>Em 27/11/2026 o Decreto 13.176 liberou chamar 72 aprovados de pesquisador que ainda não tinham sido convocados. Vale só para quem passou no concurso de 2023. <span class="tag tag--off">Portal de notícias, 03/12/2026</span></li>
+            <li>Um cursinho diz que a Fiocruz deve entrar no 3º Concurso Nacional Unificado. Não há ato oficial. Se entrar, passa a ter prova objetiva. <span class="tag tag--off">Só cursinho</span></li>
+          </ul>
         </div>
-      </details>
-
-      <details class="row">
-        <summary><span class="row__name">IPA, carreira nova do Estado de SP</span><span class="row__status">Inscrições até 22/12/2026, área ambiental</span><span class="row__pay">R$ 9.052,47</span></summary>
-        <div class="row__body">
-          <div>
-            <h3>Situação</h3>
-            <ul>
-              <li>98 vagas de Pesquisador Científico I no Instituto de Pesquisas Ambientais, banca Vunesp. <span class="tag">Secretaria de Meio Ambiente, 19/10/2026</span></li>
-              <li>Inscrições até 22/12/2026 e provas em 14/02/2027. <span class="tag tag--off">Sites de concurso, conferir no edital</span></li>
-            </ul>
-          </div>
-          <div>
-            <h3>Por que olhar mesmo sendo ambiental</h3>
-            <p>É o primeiro edital da carreira nova de pesquisador do Estado, criada pela Lei Complementar 1.435 de 2025. Ele pede doutorado e paga quase o dobro do Butantan de 2025. É o molde provável do próximo concurso da Saúde.</p>
-            <p>Etapas: objetiva com 60 questões (45 da área, 5 de português, 5 de administração pública, 5 de informática), dissertativa com 3 questões e títulos. <span class="tag tag--off">Cursinho</span></p>
-            <p>Vale abrir o edital e ver se algum perfil aceita genética ou parasitologia.</p>
-          </div>
+        <div>
+          <h4>Como foi o concurso de 2023</h4>
+          <table>
+            <thead><tr><th scope="col">Etapa, quadro de Belo Horizonte</th><th scope="col" class="num">Peso na nota</th></tr></thead>
+            <tbody>
+              <tr><td>Discursiva, 2 questões do perfil em 4 horas</td><td class="num">20%</td></tr>
+              <tr><td>Títulos: artigos, ensino, orientações, projetos</td><td class="num">35%</td></tr>
+              <tr><td>Projeto de atuação e defesa de memorial</td><td class="num">45%</td></tr>
+            </tbody>
+          </table>
+          <p>Sem prova objetiva e sem matéria comum. Não caiu lei do SUS nem português. Em Virologia caiu a imunidade aos flavivírus e a crítica de um achado de campo com mosquitos, ou seja, raciocínio científico.</p>
+          <p>Doutorado ainda não concluído não impede. Vale a ata de defesa com declaração da universidade (item 12.3.9 do edital).</p>
+          <p>Salário de entrada: vencimento R$ 6.463,37, gratificação R$ 1.619,20, titulação R$ 4.946,15 e auxílio-alimentação R$ 658,00. O valor de 2026 ainda não foi confirmado.</p>
+          <p>Não houve vaga em São Paulo. Os perfis da área dela saíram em Belo Horizonte, Rio, Recife, Salvador, Curitiba, Manaus e Porto Velho.</p>
+          <p class="src">Edital 03/2023 e anexos, lidos na íntegra. <a href="https://concurso2023.fiotec.fiocruz.br/Divulgacao/Edital-Fiocruz-2023-Pesquisador.pdf">Abrir o edital</a></p>
         </div>
-      </details>
-
-      <details class="row">
-        <summary><span class="row__name">Butantan</span><span class="row__status">Concurso de 2025 encerrado, sem previsão</span><span class="row__pay">R$ 5.037,04</span></summary>
-        <div class="row__body">
-          <div>
-            <h3>Situação</h3>
-            <ul>
-              <li>O Instituto contrata por concurso de Pesquisador Científico do Estado. O último, de 2025, teve 11 vagas pela Vunesp, uma delas em Virologia. Não exigia doutorado. <span class="tag">Agência FAPESP, 21/05/2025</span></li>
-              <li>A associação dos pesquisadores aponta 487 cargos vagos na Saúde do Estado. Não há data de concurso. <span class="tag tag--off">Revista, 18/04/2025</span></li>
-              <li>A Fundação Butantan, que contrata por CLT, não tinha vaga de pesquisador anunciada.</li>
-              <li>Adolfo Lutz, Pasteur e Instituto de Saúde: nenhum concurso achado.</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Como foi a prova de 2025</h3>
-            <table>
-              <thead><tr><th scope="col">Etapa</th><th scope="col" class="num">Pontos</th></tr></thead>
-              <tbody>
-                <tr><td>Objetiva, 80 questões, mínimo 50</td><td class="num">100</td></tr>
-                <tr><td>Títulos</td><td class="num">até 30</td></tr>
-                <tr><td>Oral, 4 questões da especialidade</td><td class="num">100</td></tr>
-              </tbody>
-            </table>
-            <p>A objetiva teve 40 questões da área, 20 de conhecimento científico geral, 10 de português, 5 de informática e 5 de administração pública. <span class="tag tag--off">Cursinho</span></p>
-            <p>Salário de 2025: R$ 5.037,04 mais prêmio de R$ 984. Com a carreira nova o valor deve subir. O IPA já paga R$ 9.052,47.</p>
-          </div>
-        </div>
-      </details>
-
-      <details class="row">
-        <summary><span class="row__name">USP, professora doutora</span><span class="row__status">Um edital por área ao longo do ano</span><span class="row__pay">R$ 16.353,01</span></summary>
-        <div class="row__body">
-          <div>
-            <h3>Situação</h3>
-            <ul>
-              <li>Parasitologia no Instituto de Ciências Biomédicas (edital 03/2026): em andamento, sem resultado final. <span class="tag">Página do ICB</span></li>
-              <li>Imunologia (edital 07/2026): inscrições encerradas em 18/05/2026. <span class="tag tag--off">Cursinho</span></li>
-              <li>Doutorado precisa estar concluído até a posse.</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Como foi a seleção de Imunologia</h3>
-            <table>
-              <thead><tr><th scope="col">Etapa</th><th scope="col" class="num">Peso</th></tr></thead>
-              <tbody>
-                <tr><td>Projeto acadêmico, nota mínima 7</td><td class="num">2</td></tr>
-                <tr><td>Memorial com arguição</td><td class="num">3</td></tr>
-                <tr><td>Projeto de pesquisa com exposição</td><td class="num">5</td></tr>
-                <tr><td>Aula de 40 a 60 minutos</td><td class="num">2</td></tr>
-              </tbody>
-            </table>
-            <p>Salário de professora doutora em dedicação integral: R$ 16.353,01 pela tabela de maio de 2025. <span class="tag">Tabela da USP</span></p>
-            <p class="src"><a href="https://ww3.icb.usp.br/con/">Acompanhar os concursos do ICB</a></p>
-          </div>
-        </div>
-      </details>
-
-      <details class="row">
-        <summary><span class="row__name">Unifesp e Unicamp</span><span class="row__status">Editais de 2026 encerrados</span><span class="row__pay">R$ 13.753,96</span></summary>
-        <div class="row__body">
-          <div>
-            <h3>Situação</h3>
-            <ul>
-              <li>Unifesp, edital 365/2026: vagas em Parasitologia, Genética e Alergia e Imunologia, 40 horas. Inscrições encerradas em 22/07/2026. <span class="tag tag--off">Cursinho</span></li>
-              <li>Unicamp, Instituto de Biologia: vaga em Imunologia, encerrada em agosto de 2026. <span class="tag tag--off">Não confirmado</span></li>
-              <li>Unesp, UFABC e UFSCar: nada achado nas quatro áreas.</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Como a Unifesp seleciona</h3>
-            <p>Prova escrita de até 4 horas, aula de 40 a 50 minutos, exposição do projeto de pesquisa e títulos com arguição do memorial. Escrita e aula pesam o dobro dos títulos. <span class="tag tag--off">Cursinho</span></p>
-            <p class="src"><a href="https://concursos.unifesp.br">Acompanhar os concursos da Unifesp</a></p>
-          </div>
-        </div>
-      </details>
-
-      <details class="row">
-        <summary><span class="row__name">Pós-doutorado FAPESP</span><span class="row__status">Vagas o ano todo, dentro de projetos</span><span class="row__pay">R$ 12.570,00</span></summary>
-        <div class="row__body">
-          <div>
-            <h3>Regras</h3>
-            <ul>
-              <li>Bolsa de R$ 12.570,00 por mês, mais reserva técnica de 10% do valor anual. <span class="tag">Agência FAPESP, 2026</span></li>
-              <li>Até 36 meses no pedido inicial. Doutorado concluído há menos de 7 anos. <span class="tag">Norma da FAPESP</span></li>
-              <li>Não é vínculo de emprego. Serve de ponte até um concurso.</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Onde aparecem as vagas</h3>
-            <p>A Agência FAPESP anuncia vagas toda semana. Em 2026 saíram vagas em imunologia e virologia no Einstein, imunobiológicos, vacinologia reversa na Unicamp, genética no Instituto de Biociências da USP e terapia gênica no CNPEM.</p>
-            <h3>Fora de São Paulo</h3>
-            <table>
-              <thead><tr><th scope="col">Bolsa</th><th scope="col" class="num">Por mês</th></tr></thead>
-              <tbody>
-                <tr><td>CNPq, pós-doutorado júnior, mais R$ 480 de bancada</td><td class="num">R$ 5.200,00</td></tr>
-                <tr><td>Faperj, Pós-doutorado Nota 10, mais R$ 1.000 de bancada</td><td class="num">R$ 6.500,00</td></tr>
-                <tr><td>Fapemig, valor do reajuste de 2024, não confirmado</td><td class="num">R$ 9.047,50</td></tr>
-              </tbody>
-            </table>
-            <p class="src"><a href="https://agencia.fapesp.br/">Abrir a Agência FAPESP</a></p>
-          </div>
-        </div>
-      </details>
-
-      <details class="row">
-        <summary><span class="row__name">Concurso Nacional Unificado: Evandro Chagas e INCA</span><span class="row__status">Próxima edição prevista para o 2º semestre de 2027</span><span class="row__pay">R$ 13.126,20</span></summary>
-        <div class="row__body">
-          <div>
-            <h3>Situação</h3>
-            <ul>
-              <li>A 2ª edição (2025 e 2026) teve vagas de Pesquisador em Saúde Pública do Ministério da Saúde. No Instituto Evandro Chagas, no Pará: Virologia (3), Parasitologia (1), Bioinformática, Entomologia e Epidemiologia. No Rio: Genética do Câncer, Oncovirologia Molecular e Terapia Celular e Gênica. <span class="tag">Anexo oficial do Bloco 1</span></li>
-              <li>Esse concurso terminou e os aprovados foram nomeados em agosto de 2026. <span class="tag">Página do Instituto Evandro Chagas</span></li>
-              <li>A 3ª edição está prevista para o 2º semestre de 2027, ainda sem edital nem cargos. O Evandro Chagas pediu 231 vagas e o INCA 1.496, sem autorização. <span class="tag tag--off">Cursinho</span></li>
-            </ul>
-          </div>
-          <div>
-            <h3>Como foi a prova da 2ª edição</h3>
-            <table>
-              <thead><tr><th scope="col">Etapa</th><th scope="col" class="num">Pontos</th></tr></thead>
-              <tbody>
-                <tr><td>Objetiva, conhecimentos gerais, 30 questões</td><td class="num">30</td></tr>
-                <tr><td>Objetiva, conhecimentos específicos, 60 questões</td><td class="num">120</td></tr>
-                <tr><td>Discursiva, 2 questões</td><td class="num">45</td></tr>
-                <tr><td>Títulos, o doutorado vale o máximo</td><td class="num">5</td></tr>
-              </tbody>
-            </table>
-            <p>Aqui é o contrário da Fiocruz: a prova objetiva decide. O bloco de saúde cobra as Leis 8.080 e 8.142, bioética, desenho de estudo epidemiológico, vigilância em saúde e o Programa Nacional de Imunizações.</p>
-            <p>Pede mestrado. Salário com doutorado: R$ 7.710,83 de base e gratificação mais R$ 5.415,37 de titulação. <span class="tag">Anexo oficial do Bloco 1</span></p>
-            <p>Se a Fiocruz entrar na 3ª edição, como diz um cursinho, o formato dela também passa a ter prova objetiva.</p>
-          </div>
-        </div>
-      </details>
-
-      <details class="row">
-        <summary><span class="row__name">Universidades federais</span><span class="row__status">Editais o ano todo, um por vaga</span><span class="row__pay">R$ 13.288,85</span></summary>
-        <div class="row__body">
-          <div>
-            <h3>Situação</h3>
-            <ul>
-              <li>Entrada com doutorado: Professora Assistente A, dedicação exclusiva. Vencimento R$ 6.180,86 mais titulação R$ 7.107,99. <span class="tag">Edital 027/2026 da UnB</span></li>
-              <li>Cada federal publica o seu edital no Diário Oficial da União e no próprio portal. Não há um site que junte todos de forma confiável.</li>
-              <li>Exemplo na área: a UFES abriu Imunologia no Departamento de Patologia (edital 124/2025). <span class="tag tag--off">Não confirmado</span></li>
-            </ul>
-          </div>
-          <div>
-            <h3>Onde olhar</h3>
-            <p>Portais de concurso docente da UnB, UFES, UFRJ, UFMG, UFPA, UFBA, UFPE e UFRGS, buscando por imunologia, parasitologia, genética e virologia.</p>
-            <p>O formato costuma repetir o das paulistas: prova escrita, aula, memorial e títulos. Confira em cada edital.</p>
-          </div>
-        </div>
-      </details>
-
-      <details class="row">
-        <summary><span class="row__name">Embrapa</span><span class="row__status">Concurso de 2024 concluído, chamando a reserva</span><span class="row__pay">R$ 12.814,61</span></summary>
-        <div class="row__body">
-          <div>
-            <h3>Situação</h3>
-            <ul>
-              <li>O concurso de 2024 teve 319 vagas de pesquisador pela banca Cebraspe. Foi homologado em 20/08/2025 e vale 2 anos, prorrogáveis por mais 2. A Embrapa estuda chamar o cadastro de reserva e não prevê edital novo. <span class="tag tag--off">Cursinho, 11/08/2026</span></li>
-              <li>As áreas de genética e sanidade não foram conferidas no edital.</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Como foi a prova de 2024</h3>
-            <table>
-              <thead><tr><th scope="col">Etapa</th><th scope="col" class="num">Pontos</th></tr></thead>
-              <tbody>
-                <tr><td>Objetiva</td><td class="num">110</td></tr>
-                <tr><td>Discursiva, redação de até 30 linhas</td><td class="num">20</td></tr>
-                <tr><td>Memorial e projeto de pesquisa</td><td class="num">10</td></tr>
-                <tr><td>Títulos</td><td class="num">10</td></tr>
-              </tbody>
-            </table>
-            <p class="src">Etapas por cursinho. Conferir no edital da Cebraspe.</p>
-          </div>
-        </div>
-      </details>
-
-      <details class="row">
-        <summary><span class="row__name">Institutos estaduais fora de SP</span><span class="row__status">Contratos temporários em Minas</span><span class="row__pay">sem valor</span></summary>
-        <div class="row__body">
-          <div>
-            <h3>Situação</h3>
-            <ul>
-              <li>A Funed, em Belo Horizonte, abriu em 2026 seleções temporárias com vagas de Pesquisador em Biologia Celular e Molecular e em Biologia Molecular e Biotecnologia. Contrato de 12 meses, prorrogável. <span class="tag tag--off">Sites de concurso, abril de 2026</span></li>
-              <li>Hemominas e laboratórios centrais de outros estados: nada achado.</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Para que serve</h3>
-            <p>Contrato temporário não dá estabilidade, mas pode ser a ponte de um ano entre o doutorado e um concurso.</p>
-          </div>
-        </div>
-      </details>
-
-    </div>
+      </div>
+    </article>
   </div>
 </section>
 
-<section class="band" id="preparo">
-  <div class="container band__grid">
-    <h2>Como se preparar</h2>
+<section class="page" id="unificado" data-title="Concurso Unificado">
+  <div class="container">
+    <div class="page__head">
+      <h2 tabindex="-1">Concurso Nacional Unificado</h2>
+      <p>É por ele que entram os pesquisadores do Ministério da Saúde. Aqui a prova objetiva decide.</p>
+    </div>
+    <article class="inst">
+      <div class="inst__head"><h3>Evandro Chagas e INCA</h3><span class="inst__pay">R$ 13.126,20</span><span class="inst__status">3ª edição prevista para o 2º semestre de 2027</span></div>
+      <div class="inst__body">
+        <div>
+          <h4>Situação</h4>
+          <ul>
+            <li>A 2ª edição (2025 e 2026) teve vagas de Pesquisador em Saúde Pública. No Instituto Evandro Chagas, no Pará: Virologia (3), Parasitologia (1), Bioinformática, Entomologia e Epidemiologia. No Rio: Genética do Câncer, Oncovirologia Molecular e Terapia Celular e Gênica. <span class="tag">Anexo oficial do Bloco 1</span></li>
+            <li>Esse concurso terminou e os aprovados foram nomeados em agosto de 2026. <span class="tag">Página do Instituto Evandro Chagas</span></li>
+            <li>A 3ª edição está prevista para o 2º semestre de 2027, ainda sem edital nem cargos. O Evandro Chagas pediu 231 vagas e o INCA 1.496, sem autorização. <span class="tag tag--off">Cursinho</span></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Como foi a prova da 2ª edição</h4>
+          <table>
+            <thead><tr><th scope="col">Etapa</th><th scope="col" class="num">Pontos</th></tr></thead>
+            <tbody>
+              <tr><td>Objetiva, conhecimentos gerais, 30 questões</td><td class="num">30</td></tr>
+              <tr><td>Objetiva, conhecimentos específicos, 60 questões</td><td class="num">120</td></tr>
+              <tr><td>Discursiva, 2 questões</td><td class="num">45</td></tr>
+              <tr><td>Títulos, o doutorado vale o máximo</td><td class="num">5</td></tr>
+            </tbody>
+          </table>
+          <p>O bloco de saúde cobra as Leis 8.080 e 8.142, bioética, desenho de estudo epidemiológico, vigilância em saúde e o Programa Nacional de Imunizações.</p>
+          <p>Pede mestrado. Salário com doutorado: R$ 7.710,83 de base e gratificação mais R$ 5.415,37 de titulação. <span class="tag">Anexo oficial do Bloco 1</span></p>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="page" id="estado" data-title="Estado de SP">
+  <div class="container">
+    <div class="page__head">
+      <h2 tabindex="-1">Estado de São Paulo</h2>
+      <p>A carreira de pesquisador do Estado mudou em 2025. O primeiro edital novo pede doutorado e paga quase o dobro.</p>
+    </div>
+    <article class="inst">
+      <div class="inst__head"><h3>IPA, Instituto de Pesquisas Ambientais</h3><span class="inst__pay">R$ 9.052,47</span><span class="inst__status">Inscrições até 22/12/2026, área ambiental</span></div>
+      <div class="inst__body">
+        <div>
+          <h4>Situação</h4>
+          <ul>
+            <li>98 vagas de Pesquisador Científico I, banca Vunesp. <span class="tag">Secretaria de Meio Ambiente, 19/10/2026</span></li>
+            <li>Inscrições até 22/12/2026 e provas em 14/02/2027. <span class="tag tag--off">Sites de concurso, conferir no edital</span></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Por que olhar mesmo sendo ambiental</h4>
+          <p>É o primeiro edital da carreira nova, criada pela Lei Complementar 1.435 de 2025. É o molde provável do próximo concurso da Saúde.</p>
+          <p>Etapas: objetiva com 60 questões (45 da área, 5 de português, 5 de administração pública, 5 de informática), dissertativa com 3 questões e títulos. <span class="tag tag--off">Cursinho</span></p>
+          <p>Vale abrir o edital e ver se algum perfil aceita genética ou parasitologia.</p>
+        </div>
+      </div>
+    </article>
+    <article class="inst">
+      <div class="inst__head"><h3>Butantan</h3><span class="inst__pay">R$ 5.037,04</span><span class="inst__status">Concurso de 2025 encerrado, sem previsão</span></div>
+      <div class="inst__body">
+        <div>
+          <h4>Situação</h4>
+          <ul>
+            <li>O Instituto contrata por concurso de Pesquisador Científico do Estado. O último, de 2025, teve 11 vagas pela Vunesp, uma delas em Virologia. Não exigia doutorado. <span class="tag">Agência FAPESP, 21/05/2025</span></li>
+            <li>A associação dos pesquisadores aponta 487 cargos vagos na Saúde do Estado. Não há data de concurso. <span class="tag tag--off">Revista, 18/04/2025</span></li>
+            <li>A Fundação Butantan, que contrata por CLT, não tinha vaga de pesquisador anunciada.</li>
+            <li>Adolfo Lutz, Pasteur e Instituto de Saúde: nenhum concurso achado.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Como foi a prova de 2025</h4>
+          <table>
+            <thead><tr><th scope="col">Etapa</th><th scope="col" class="num">Pontos</th></tr></thead>
+            <tbody>
+              <tr><td>Objetiva, 80 questões, mínimo 50</td><td class="num">100</td></tr>
+              <tr><td>Títulos</td><td class="num">até 30</td></tr>
+              <tr><td>Oral, 4 questões da especialidade</td><td class="num">100</td></tr>
+            </tbody>
+          </table>
+          <p>A objetiva teve 40 questões da área, 20 de conhecimento científico geral, 10 de português, 5 de informática e 5 de administração pública. <span class="tag tag--off">Cursinho</span></p>
+          <p>Salário de 2025: R$ 5.037,04 mais prêmio de R$ 984. Com a carreira nova o valor deve subir.</p>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="page" id="universidades" data-title="Universidades">
+  <div class="container">
+    <div class="page__head">
+      <h2 tabindex="-1">Universidades</h2>
+      <p>Abrem um edital por vaga ao longo do ano. Pedem aula, memorial e projeto de pesquisa.</p>
+    </div>
+    <article class="inst">
+      <div class="inst__head"><h3>USP, professora doutora</h3><span class="inst__pay">R$ 16.353,01</span><span class="inst__status">Um edital por área ao longo do ano</span></div>
+      <div class="inst__body">
+        <div>
+          <h4>Situação</h4>
+          <ul>
+            <li>Parasitologia no Instituto de Ciências Biomédicas (edital 03/2026): em andamento, sem resultado final. <span class="tag">Página do ICB</span></li>
+            <li>Imunologia (edital 07/2026): inscrições encerradas em 18/05/2026. <span class="tag tag--off">Cursinho</span></li>
+            <li>O doutorado precisa estar concluído até a posse.</li>
+          </ul>
+          <p class="src"><a href="https://ww3.icb.usp.br/con/">Acompanhar os concursos do ICB</a></p>
+        </div>
+        <div>
+          <h4>Como foi a seleção de Imunologia</h4>
+          <table>
+            <thead><tr><th scope="col">Etapa</th><th scope="col" class="num">Peso</th></tr></thead>
+            <tbody>
+              <tr><td>Projeto acadêmico, nota mínima 7</td><td class="num">2</td></tr>
+              <tr><td>Memorial com arguição</td><td class="num">3</td></tr>
+              <tr><td>Projeto de pesquisa com exposição</td><td class="num">5</td></tr>
+              <tr><td>Aula de 40 a 60 minutos</td><td class="num">2</td></tr>
+            </tbody>
+          </table>
+          <p>Salário em dedicação integral pela tabela de maio de 2025. <span class="tag">Tabela da USP</span></p>
+        </div>
+      </div>
+    </article>
+    <article class="inst">
+      <div class="inst__head"><h3>Unifesp e Unicamp</h3><span class="inst__pay">R$ 13.753,96</span><span class="inst__status">Editais de 2026 encerrados</span></div>
+      <div class="inst__body">
+        <div>
+          <h4>Situação</h4>
+          <ul>
+            <li>Unifesp, edital 365/2026: vagas em Parasitologia, Genética e Alergia e Imunologia, 40 horas. Inscrições encerradas em 22/07/2026. <span class="tag tag--off">Cursinho</span></li>
+            <li>Unicamp, Instituto de Biologia: vaga em Imunologia, encerrada em agosto de 2026. <span class="tag tag--off">Não confirmado</span></li>
+            <li>Unesp, UFABC e UFSCar: nada achado nas quatro áreas.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Como a Unifesp seleciona</h4>
+          <p>Prova escrita de até 4 horas, aula de 40 a 50 minutos, exposição do projeto de pesquisa e títulos com arguição do memorial. Escrita e aula pesam o dobro dos títulos. <span class="tag tag--off">Cursinho</span></p>
+          <p class="src"><a href="https://concursos.unifesp.br">Acompanhar os concursos da Unifesp</a></p>
+        </div>
+      </div>
+    </article>
+    <article class="inst">
+      <div class="inst__head"><h3>Universidades federais</h3><span class="inst__pay">R$ 13.288,85</span><span class="inst__status">Editais o ano todo, um por vaga</span></div>
+      <div class="inst__body">
+        <div>
+          <h4>Situação</h4>
+          <ul>
+            <li>Entrada com doutorado: Professora Assistente A, dedicação exclusiva. Vencimento R$ 6.180,86 mais titulação R$ 7.107,99. <span class="tag">Edital 027/2026 da UnB</span></li>
+            <li>Cada federal publica o seu edital no Diário Oficial da União e no próprio portal. Não há um site que junte todos de forma confiável.</li>
+            <li>Exemplo na área: a UFES abriu Imunologia no Departamento de Patologia (edital 124/2025). <span class="tag tag--off">Não confirmado</span></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Onde olhar</h4>
+          <p>Portais de concurso docente da UnB, UFES, UFRJ, UFMG, UFPA, UFBA, UFPE e UFRGS, buscando por imunologia, parasitologia, genética e virologia.</p>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="page" id="posdoc" data-title="Pós-doutorado">
+  <div class="container">
+    <div class="page__head">
+      <h2 tabindex="-1">Pós-doutorado</h2>
+      <p>Abre o ano todo e serve de ponte até um concurso. Não é vínculo de emprego.</p>
+    </div>
+    <article class="inst">
+      <div class="inst__head"><h3>FAPESP</h3><span class="inst__pay">R$ 12.570,00</span><span class="inst__status">Vagas o ano todo, dentro de projetos</span></div>
+      <div class="inst__body">
+        <div>
+          <h4>Regras</h4>
+          <ul>
+            <li>Bolsa de R$ 12.570,00 por mês, mais reserva técnica de 10% do valor anual. <span class="tag">Agência FAPESP, 2026</span></li>
+            <li>Até 36 meses no pedido inicial. Doutorado concluído há menos de 7 anos. <span class="tag">Norma da FAPESP</span></li>
+          </ul>
+          <p class="src"><a href="https://agencia.fapesp.br/">Abrir a Agência FAPESP</a></p>
+        </div>
+        <div>
+          <h4>Onde aparecem as vagas</h4>
+          <p>A Agência FAPESP anuncia vagas toda semana. Em 2026 saíram vagas em imunologia e virologia no Einstein, imunobiológicos, vacinologia reversa na Unicamp, genética no Instituto de Biociências da USP e terapia gênica no CNPEM.</p>
+        </div>
+      </div>
+    </article>
+    <article class="inst">
+      <div class="inst__head"><h3>Fora de São Paulo</h3><span class="inst__pay">até R$ 9.047,50</span><span class="inst__status">Bolsas federais e estaduais</span></div>
+      <div class="inst__body">
+        <div>
+          <h4>Valores</h4>
+          <table>
+            <thead><tr><th scope="col">Bolsa</th><th scope="col" class="num">Por mês</th></tr></thead>
+            <tbody>
+              <tr><td>CNPq, pós-doutorado júnior, mais R$ 480 de bancada</td><td class="num">R$ 5.200,00</td></tr>
+              <tr><td>Faperj, Pós-doutorado Nota 10, mais R$ 1.000 de bancada</td><td class="num">R$ 6.500,00</td></tr>
+              <tr><td>Fapemig, valor do reajuste de 2024, não confirmado</td><td class="num">R$ 9.047,50</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div>
+          <h4>O que comparar</h4>
+          <p>A bolsa da FAPESP paga mais que o dobro da do CNPq. A da Faperj exige projeto coordenado por pesquisador de pós-graduação no Rio.</p>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="page" id="outros" data-title="Embrapa e outros">
+  <div class="container">
+    <div class="page__head">
+      <h2 tabindex="-1">Embrapa e outros</h2>
+      <p>Opções sem edital aberto, mas que valem ficar no radar.</p>
+    </div>
+    <article class="inst">
+      <div class="inst__head"><h3>Embrapa</h3><span class="inst__pay">R$ 12.814,61</span><span class="inst__status">Concurso de 2024 concluído, chamando a reserva</span></div>
+      <div class="inst__body">
+        <div>
+          <h4>Situação</h4>
+          <ul>
+            <li>O concurso de 2024 teve 319 vagas de pesquisador pela banca Cebraspe. Foi homologado em 20/08/2025 e vale 2 anos, prorrogáveis por mais 2. A Embrapa estuda chamar o cadastro de reserva e não prevê edital novo. <span class="tag tag--off">Cursinho, 11/08/2026</span></li>
+            <li>As áreas de genética e sanidade não foram conferidas no edital.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Como foi a prova de 2024</h4>
+          <table>
+            <thead><tr><th scope="col">Etapa</th><th scope="col" class="num">Pontos</th></tr></thead>
+            <tbody>
+              <tr><td>Objetiva</td><td class="num">110</td></tr>
+              <tr><td>Discursiva, redação de até 30 linhas</td><td class="num">20</td></tr>
+              <tr><td>Memorial e projeto de pesquisa</td><td class="num">10</td></tr>
+              <tr><td>Títulos</td><td class="num">10</td></tr>
+            </tbody>
+          </table>
+          <p class="src">Etapas por cursinho. Conferir no edital da Cebraspe.</p>
+        </div>
+      </div>
+    </article>
+    <article class="inst">
+      <div class="inst__head"><h3>Institutos estaduais fora de SP</h3><span class="inst__pay">sem valor</span><span class="inst__status">Contratos temporários em Minas</span></div>
+      <div class="inst__body">
+        <div>
+          <h4>Situação</h4>
+          <ul>
+            <li>A Funed, em Belo Horizonte, abriu em 2026 seleções temporárias com vagas de Pesquisador em Biologia Celular e Molecular e em Biologia Molecular e Biotecnologia. Contrato de 12 meses, prorrogável. <span class="tag tag--off">Sites de concurso, abril de 2026</span></li>
+            <li>Hemominas e laboratórios centrais de outros estados: nada achado.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Para que serve</h4>
+          <p>Contrato temporário não dá estabilidade, mas pode ser a ponte de um ano entre o doutorado e um concurso.</p>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="page" id="preparo" data-title="Como se preparar">
+  <div class="container">
+    <div class="page__head">
+      <h2 tabindex="-1">Como se preparar</h2>
+      <p>Cada casa cobra uma coisa. Seis frentes cobrem quase tudo.</p>
+    </div>
     <ol class="steps">
-      <li><div><strong>O currículo é a prova</strong>Na Fiocruz, títulos e memorial somaram 80% da nota. Artigo como primeira ou última autora vale o dobro da coautoria.</div></li>
-      <li><div><strong>Projeto casado com a casa</strong>O projeto da Fiocruz tem de seguir a missão da unidade e o relatório do IX Congresso Interno.</div></li>
-      <li><div><strong>Discursiva no relógio</strong>Refazer as provas de 2024 do perfil mais próximo: 2 questões em 4 horas, de 50 a 150 linhas cada.</div></li>
-      <li><div><strong>Uma aula pronta</strong>Universidade cobra aula de 40 a 60 minutos e defesa do memorial.</div></li>
-      <li><div><strong>Lei do SUS para o Unificado</strong>O Concurso Nacional Unificado decide na objetiva: Leis 8.080 e 8.142, bioética, epidemiologia e vigilância. Butantan e a carreira de SP também têm objetiva, pela Vunesp.</div></li>
-      <li><div><strong>Alertas toda semana</strong>Agência FAPESP, Diário Oficial do Estado e as páginas de concurso da USP, Unifesp e Unicamp.</div></li>
+      <li><span class="steps__n">01</span><div><strong>O currículo é a prova</strong>Na Fiocruz, títulos e memorial somaram 80% da nota. Artigo como primeira ou última autora vale o dobro da coautoria.</div></li>
+      <li><span class="steps__n">02</span><div><strong>Projeto casado com a casa</strong>O projeto da Fiocruz tem de seguir a missão da unidade e o relatório do IX Congresso Interno.</div></li>
+      <li><span class="steps__n">03</span><div><strong>Discursiva no relógio</strong>Refazer as provas de 2024 do perfil mais próximo: 2 questões em 4 horas, de 50 a 150 linhas cada.</div></li>
+      <li><span class="steps__n">04</span><div><strong>Uma aula pronta</strong>Universidade cobra aula de 40 a 60 minutos e defesa do memorial.</div></li>
+      <li><span class="steps__n">05</span><div><strong>Lei do SUS para o Unificado</strong>O Concurso Nacional Unificado decide na objetiva: Leis 8.080 e 8.142, bioética, epidemiologia e vigilância. Butantan e a carreira de SP também têm objetiva, pela Vunesp.</div></li>
+      <li><span class="steps__n">06</span><div><strong>Alertas toda semana</strong>Agência FAPESP, Diário Oficial do Estado e as páginas de concurso da USP, Unifesp e Unicamp.</div></li>
     </ol>
   </div>
 </section>
 
-<section class="section" id="fontes">
+<section class="page" id="fontes" data-title="Fontes">
   <div class="container">
-    <div class="section__head">
-      <h2>Fontes</h2>
+    <div class="page__head">
+      <h2 tabindex="-1">Fontes</h2>
       <p>Fonte oficial é edital, Diário Oficial ou órgão público. Site de cursinho serve só de apoio.</p>
     </div>
     <ul class="sources">
@@ -351,30 +403,78 @@
       <li><a href="https://atlaspublico.com.br/noticias/fiocruz-define-criterios-para-reservar-20pct-das-72-vagas-107559">72 vagas extras de pesquisador, Fiocruz</a> <span class="tag tag--off">portal de notícias</span></li>
       <li><a href="https://blog.grancursosonline.com.br/concurso-fiocruz/">Situação do pedido da Fiocruz</a> <span class="tag tag--off">cursinho</span></li>
       <li><a href="https://congressointerno.fiocruz.br/sites/congressointerno.fiocruz.br/files/documentos/IX%20Congresso%20Interno%20Fiocruz%20-%20Relat%C3%B3rio%20Final.pdf">Relatório do IX Congresso Interno da Fiocruz</a> <span class="tag">oficial</span></li>
+      <li><a href="https://conhecimento.fgv.br/sites/default/files/concursos/cpnu2_anexo_blocotematico1_8aret.pdf">Concurso Nacional Unificado 2, anexo do Bloco 1</a> <span class="tag">oficial</span></li>
+      <li><a href="https://www.gov.br/iec/pt-br/acesso-a-informacao/servidores/cnu2-instituto-evandro-chagas">Instituto Evandro Chagas, nomeações do Unificado 2</a> <span class="tag">oficial</span></li>
+      <li><a href="https://concursosnobrasil.com/concursos/br/2026/10/30/cnu-2027-devera-oferecer-ate-3-mil-vagas-mas-ainda-nao-tem-data/">Previsão do Unificado 3 em 2027</a> <span class="tag tag--off">site de concurso</span></li>
       <li><a href="https://agencia.fapesp.br/instituto-butantan-abre-11-vagas-de-pesquisador-cientifico-i/54799">Concurso do Butantan, 2025</a> <span class="tag">oficial</span></li>
       <li><a href="https://www.al.sp.gov.br/repositorio/legislacao/lei.complementar/2025/lei.complementar-1435-31.10.2025.html">Lei Complementar 1.435 de 2025, carreira nova</a> <span class="tag">oficial</span></li>
       <li><a href="https://semil.sp.gov.br/2026/10/ipa-abre-concurso-com-98-vagas-para-reforcar-pesquisas-ambientais-no-estado/">Concurso do IPA, 98 vagas</a> <span class="tag">oficial</span></li>
       <li><a href="https://drh.usp.br/wp-content/uploads/Tabela-Vencimentos-Docentes-05-2025.pdf">Tabela de salários docentes da USP</a> <span class="tag">oficial</span></li>
-      <li><a href="https://fapesp.br/bolsas/pd">Regras da bolsa de pós-doutorado FAPESP</a> <span class="tag">oficial</span></li>
-      <li><a href="https://conhecimento.fgv.br/sites/default/files/concursos/cpnu2_anexo_blocotematico1_8aret.pdf">Concurso Nacional Unificado 2, anexo do Bloco 1</a> <span class="tag">oficial</span></li>
-      <li><a href="https://www.gov.br/iec/pt-br/acesso-a-informacao/servidores/cnu2-instituto-evandro-chagas">Instituto Evandro Chagas, nomeações do Unificado 2</a> <span class="tag">oficial</span></li>
-      <li><a href="https://concursosnobrasil.com/concursos/br/2026/10/30/cnu-2027-devera-oferecer-ate-3-mil-vagas-mas-ainda-nao-tem-data/">Previsão do Unificado 3 em 2027</a> <span class="tag tag--off">site de concurso</span></li>
       <li><a href="https://concursos.unb.br/images/phocadownload/docentes/efetivos/2026/027/SEI_13795872_Edital_027_2.pdf">Edital docente 027/2026 da UnB, salário de entrada</a> <span class="tag">oficial</span></li>
-      <li><a href="https://folha.qconcursos.com/n/concurso-embrapa-2026-estudo-chamadas-do-cr">Embrapa, cadastro de reserva</a> <span class="tag tag--off">cursinho</span></li>
+      <li><a href="https://fapesp.br/bolsas/pd">Regras da bolsa de pós-doutorado FAPESP</a> <span class="tag">oficial</span></li>
       <li><a href="https://www.gov.br/cnpq/pt-br/acesso-a-informacao/bolsas-e-auxilios/copy_of_modalidades/tabela-de-valores-no-pais">Tabela de bolsas do CNPq</a> <span class="tag">oficial</span></li>
       <li><a href="https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_39_2025_-_Pós-doutorado_Nota_10_(PDR-10).pdf">Faperj, Pós-doutorado Nota 10</a> <span class="tag">oficial</span></li>
+      <li><a href="https://folha.qconcursos.com/n/concurso-embrapa-2026-estudo-chamadas-do-cr">Embrapa, cadastro de reserva</a> <span class="tag tag--off">cursinho</span></li>
     </ul>
+    <p class="foot-note">Levantamento feito em 11 de dezembro de 2026. Salários são brutos e de entrada. Antes de se inscrever, confira sempre o edital oficial.</p>
   </div>
 </section>
 
 </main>
 
-<footer class="foot">
-  <div class="container">
-    <p>Levantamento feito em 11 de dezembro de 2026. Salários são brutos e de entrada.</p>
-    <p>Antes de se inscrever, confira sempre o edital oficial.</p>
+<nav class="pager" aria-label="Paginação">
+  <div class="container pager__in">
+    <button class="pbtn pbtn--prev" id="prev" type="button"><small>Anterior</small><span id="prevt"></span></button>
+    <span class="pager__count" id="count" aria-live="polite"></span>
+    <button class="pbtn pbtn--next" id="next" type="button"><small>Próxima</small><span id="nextt"></span></button>
   </div>
-</footer>
+</nav>
 
+<script>
+{
+  const P = [...document.querySelectorAll('.page')].map(p => ({ id: p.id, t: p.dataset.title }));
+  const prev = document.getElementById('prev'), next = document.getElementById('next'), count = document.getElementById('count');
+  let cur = 0;
+  function show(i, focus) {
+    cur = Math.max(0, Math.min(P.length - 1, i));
+    document.querySelectorAll('.page').forEach(p => p.classList.toggle('on', p.id === P[cur].id));
+    document.querySelectorAll('#tabs a').forEach(a => {
+      if (a.getAttribute('href') === '#' + P[cur].id) { a.setAttribute('aria-current', 'page'); a.scrollIntoView({ block: 'nearest', inline: 'nearest' }); }
+      else a.removeAttribute('aria-current');
+    });
+    count.textContent = (cur + 1) + ' de ' + P.length;
+    prev.hidden = cur === 0; next.hidden = cur === P.length - 1;
+    document.getElementById('prevt').textContent = cur > 0 ? P[cur - 1].t : '';
+    document.getElementById('nextt').textContent = cur < P.length - 1 ? P[cur + 1].t : '';
+    window.scrollTo(0, 0);
+    if (focus) { const h = document.querySelector('#' + P[cur].id + ' [tabindex="-1"]'); if (h) h.focus({ preventScroll: true }); }
+  }
+  function go(id, focus) {
+    const i = P.findIndex(p => p.id === id); if (i < 0) return;
+    if (location.hash !== '#' + id) { try { history.pushState(null, '', '#' + id); } catch (e) {} }
+    show(i, focus);
+  }
+  function fromHash() { const id = (location.hash || '').slice(1); const i = P.findIndex(p => p.id === id); show(i < 0 ? 0 : i, false); }
+  document.addEventListener('click', e => { const a = e.target.closest('a[href^="#"]'); if (!a) return; e.preventDefault(); go(a.getAttribute('href').slice(1), true); });
+  prev.addEventListener('click', () => go(P[cur - 1].id, true));
+  next.addEventListener('click', () => go(P[cur + 1].id, true));
+  document.addEventListener('keydown', e => {
+    if (e.target.closest('input,textarea')) return;
+    if (e.key === 'ArrowRight' && cur < P.length - 1) go(P[cur + 1].id, true);
+    if (e.key === 'ArrowLeft' && cur > 0) go(P[cur - 1].id, true);
+  });
+  let tx = 0, ty = 0, ok = false;
+  document.addEventListener('touchstart', e => { ok = !e.target.closest('.tabs,table'); tx = e.touches[0].clientX; ty = e.touches[0].clientY; }, { passive: true });
+  document.addEventListener('touchend', e => {
+    if (!ok) return;
+    const dx = e.changedTouches[0].clientX - tx, dy = e.changedTouches[0].clientY - ty;
+    if (Math.abs(dx) > 70 && Math.abs(dy) < 45) { if (dx < 0 && cur < P.length - 1) go(P[cur + 1].id, true); if (dx > 0 && cur > 0) go(P[cur - 1].id, true); }
+  }, { passive: true });
+  window.addEventListener('popstate', fromHash);
+  window.addEventListener('hashchange', fromHash);
+  try { history.scrollRestoration = 'manual'; } catch (e) {}
+  fromHash();
+}
+</script>
 </body>
 </html>
